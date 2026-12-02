@@ -1,0 +1,34 @@
+# Compilación Java / Maven
+/target/
+*.class
+
+# IntelliJ, Eclipse y VS Code
+/.idea/
+*.iml
+*.ipr
+*.iws
+/.classpath
+/.project
+/.settings/
+/.vscode/
+
+# Variables y configuración local
+.env
+.env.*
+!.env.example
+!.env.*.example
+/src/main/resources/application-local.yml
+/src/main/resources/application-local.yaml
+/src/main/resources/application-local.properties
+
+# Logs y diagnósticos
+/logs/
+*.log
+*.hprof
+hs_err_pid*
+replay_pid*
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+Desktop.ini
